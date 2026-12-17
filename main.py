@@ -5,6 +5,7 @@ Writes one sentence to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output).
 """
 import os
 
+# The fridge has seen things. Mostly cheese-related things.
 LINE = (
     "Family update: the cheese has been visited four times tonight, "
     "and at this point I'm not a fridge, I'm an accomplice."
